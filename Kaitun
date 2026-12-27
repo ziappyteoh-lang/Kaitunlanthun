@@ -1,0 +1,138 @@
+{
+  "system_metadata": {
+    "profile_name": "Kaitun_Master_Endgame_2026",
+    "version": "4.2.0",
+    "author": "GameSystems_TechWriter",
+    "environment": "Blox_Fruits_Production"
+  },
+  "master_priority_queue": {
+    "priority_loot_gift_boxes": true,
+    "preemption_interrupt_delay_ms": 50,
+    "gift_box_search_radius_studs": 5000,
+    "auto_sweep_holiday_mobs": true
+  },
+  "modules_toggles": {
+    "enable_p1_holiday_looting": true,
+    "enable_p2_christmas_2026_event": true,
+    "enable_p3_progression_leveling": true,
+    "enable_p4_combat_fruit_raids": true,
+    "enable_p5_endgame_gear_races": true,
+    "enable_p6_afk_utilities": true
+  },
+  "christmas_2026_event_settings": {
+    "temporal_gate": {
+      "auto_disable_after_expiry": true,
+      "event_start_epoch": 1735008000,
+      "event_end_epoch": 1736035199
+    },
+    "chimney_delivery": {
+      "auto_deliver_chimneys": true,
+      "total_chimneys": 8,
+      "instant_swap_stockings_threshold": 10
+    },
+    "krampus_boss": {
+      "auto_summon_krampus": true,
+      "min_stockings_for_krampus": 10,
+      "min_ornaments_for_krampus": 30,
+      "target_drop_item": "Krampus_Antlers_Crown",
+      "stop_after_unlocking_crown": true
+    },
+    "gacha_chromatic": {
+      "auto_spin_chromatic_box": true,
+      "reserve_ornaments_limit": 50,
+      "target_skin_rarity": ["Mythical", "Legendary"],
+      "target_accessory": "Red_Ribbon"
+    },
+    "auto_claim_free_presents": true
+  },
+  "progression_settings": {
+    "target_level_cap": 3000,
+    "standard_leveling_max": 2800,
+    "island_secrets_leveling_range": [2801, 3000],
+    "auto_stats_distribution": {
+      "mode": "Balanced_Melee_Defense_Fruit",
+      "ratios": {
+        "melee": 0.40,
+        "defense": 0.40,
+        "sword": 0.00,
+        "gun": 0.00,
+        "demon_fruit": 0.20
+      }
+    },
+    "sea_travel": {
+      "auto_travel_sea_2": true,
+      "auto_travel_sea_3": true
+    }
+  },
+  "combat_mastery_and_fruit": {
+    "fighting_styles": {
+      "auto_unlock_godhuman": true,
+      "auto_unlock_sanguine_art": true
+    },
+    "haki": {
+      "auto_buso_max_level": true,
+      "auto_ken_v2": true
+    },
+    "fruit_logistics": {
+      "auto_snipe_dealer": true,
+      "auto_store_fruit": true,
+      "eat_priority_list": ["Dragon-Northern", "Venom", "Dough", "Kitsune"],
+      "raid_fuel_fruit_max_value": 1000000
+    },
+    "raids": {
+      "auto_farm_fragments": true,
+      "target_fragments_buffer": 50000,
+      "auto_awaken_equipped_fruit": true
+    }
+  },
+  "endgame_gear_and_2026_updates": {
+    "swords_guns": {
+      "auto_unlock_cdk": true,
+      "auto_unlock_soul_guitar": true
+    },
+    "race_v4": {
+      "auto_find_mirage": true,
+      "auto_pull_lever": true,
+      "auto_trial": true
+    },
+    "sea_lairs_expedition": {
+      "enabled": true,
+      "farm_fruit_shards": true,
+      "farm_ancient_relics": true,
+      "min_sea_danger_level": 6
+    },
+    "venom_rework_dragon_chef": {
+      "execute_venom_stacking_logic": true,
+      "complete_northern_dragon_quest": true,
+      "auto_chef_subclass_mastery": true,
+      "auto_cook_buff_food": true
+    }
+  },
+  "afk_utility_and_networking": {
+    "server_hop": {
+      "hop_when_boss_killed": true,
+      "hop_when_no_gift_boxes": false,
+      "max_server_ping": 120,
+      "max_players_in_server": 8
+    },
+    "performance": {
+      "low_graphics_mode": true,
+      "limit_fps_background": 30,
+      "disable_3d_render": false,
+      "memory_garbage_collection_interval_sec": 900
+    },
+    "anti_stuck": {
+      "timeout_threshold_sec": 10,
+      "max_noclip_retries": 3,
+      "force_reset_character_on_critical_stuck": true
+    },
+    "discord_telemetry": {
+      "enabled": true,
+      "webhook_url": "https://discord.com/api/webhooks/YOUR_WEBHOOK_ID/YOUR_WEBHOOK_TOKEN",
+      "notification_interval_sec": 600,
+      "log_gift_boxes_loot": true,
+      "log_krampus_item_obtained": true,
+      "log_level_milestones": true
+    }
+  }
+}
